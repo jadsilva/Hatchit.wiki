@@ -4,3 +4,4 @@
 * https://lunarg.com
 * https://vulkan.lunarg.com
 * https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html
+* https://launchpad.net/~canonical-x/+archive/ubuntu/vulkan
