@@ -5,3 +5,4 @@
 * https://vulkan.lunarg.com
 * https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html
 * https://launchpad.net/~canonical-x/+archive/ubuntu/vulkan
+* http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
