@@ -3,6 +3,7 @@
 * https://git-scm.com/docs/git-submodule
 * http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
 * https://cmake.org/cmake-tutorial/
+* https://cmake.org/cmake/help/v3.0/module/FindPkgConfig.html
 * http://www.glfw.org
 * https://lunarg.com
 * https://vulkan.lunarg.com
