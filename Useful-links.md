@@ -1,4 +1,5 @@
 * https://opensource.com/life/16/10/hatchit
+* https://help.github.com/articles/working-with-forks/
 * https://git-scm.com/docs/git-submodule
 * http://tldp.org/HOWTO/Program-Library-HOWTO/shared-libraries.html
 * https://cmake.org/cmake-tutorial/
